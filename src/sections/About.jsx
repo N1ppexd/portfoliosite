@@ -1,7 +1,7 @@
 function About() {
   return (
     <section className="section about" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">I love technology and games.</h2>
+      <h2 id="about-title">I love technology.</h2>
       <div className="about-content">
         <div className="about-card">
           

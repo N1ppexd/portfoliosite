@@ -49,6 +49,13 @@ export default function ExpertiseDialog({ selectedArea, closeDetails, closeButto
                             <li key={topic}>{topic}</li>
                         ))}
                     </ul>
+                    {selectedArea.repo && (
+                        <div className="project-dialog-links">
+                            <a className="button button-secondary" href={selectedArea.repo.url} rel="noreferrer" target="_blank">
+                                {selectedArea.repo.label} <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    )}
                 </div>
             </div>
         </div>

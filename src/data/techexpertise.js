@@ -24,8 +24,10 @@ export const expertiseAreas = [
 			"I use AI tools to improve my workflow, automate repetitive tasks, and accelerate the prototyping process while ensuring that the final output remains under human control.",
 			"For example, I have used AI agents to generate prototypes and test ideas quickly, which has allowed me to iterate faster and focus on refining the final product."+
 			" I have also created custom AI skills for specific tasks, making the output from agent-assisted coding easier to understand and review.",
+			"nodeFlow is an example of a project I worked on using agentic coding: an interactive node graph and flowchart visualization package.",
 		],
 		topics: ["Creative workflows", "Rapid prototyping", "Human-led results"],
+		repo: { url: "https://github.com/N1ppexd/nodeFlow", label: "View nodeFlow on GitHub" },
 	},
 	{
 		number: "03",

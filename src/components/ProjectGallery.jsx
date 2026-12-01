@@ -52,7 +52,7 @@ export function ProjectGallery({ project }) {
         onTouchStart={handleTouchStart}
       >
         <img
-          className="project-gallery-image"
+          className={`project-gallery-image${project.containImages ? ' project-image--contain' : ''}`}
           src={project.gallery[currentImageIndex]}
           alt={`${project.title} gallery image ${currentImageIndex + 1}`}
         />

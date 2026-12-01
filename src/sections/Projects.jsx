@@ -242,7 +242,7 @@ function Projects({ sections }) {
                       rel="noreferrer"
                       target="_blank"
                     >
-                      Visit project <span aria-hidden="true">↗</span>
+                      {selectedProject.urlLabel ?? 'Visit project'} <span aria-hidden="true">↗</span>
                     </a>
                   )}
                   {selectedProject.repoLink && (

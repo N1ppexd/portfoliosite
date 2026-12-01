@@ -76,3 +76,34 @@ https://n1ppe.itch.io/alien-rescue
 Ilta Games Oy, My own company I made for my solo project Shifter, currently not active due to lack of funding and time.
 Pelifarmi, We made 4 games in small teams, I learned to work together. In pelifarmi one of my ideas for a game that was made was getting rid of it.
 Froggy daycare also got started from there.
+
+# Portfolio design and interactions
+
+- Keep the page order: Hero, About, Showcase, Expertise & Skills, Projects, Experience, Contact.
+  The hero's "View my work" link leads to the showcase. About and Experience remain on
+  the page but are not links in the top navigation.
+- The showcase highlights larger projects one at a time, starting with Shifter.
+  Show one large media item per project, preferring video when appropriate; Froggy
+  Daycare uses its Steam capsule image. Keep the pause and navigation controls and
+  suspend automatic rotation during interaction. Respect reduced motion, including
+  pausing rotation and disabling automatic video playback.
+- Keep each showcase theme distinct: Shifter is dark with animated, upright red
+  rectangular glitches that also affect its title; Fusion Guards is mechanical;
+  Froggy Daycare is soft and pastel. Avoid horizontal or diagonal glitch lines,
+  excess red, and surrounding gradients on the Fusion and Froggy cards. The hero
+  also has a glitch effect. Decorative effects must not obstruct controls or add
+  duplicate accessible text.
+- Expertise & Skills and Projects use the shared `src/components/Tabs.jsx` component.
+  Use the same directional slide transition for those panels and the showcase.
+  Support swiping on their content without interfering with vertical scrolling,
+  taps, or video controls. Preserve keyboard navigation and the `#skills` deep link.
+- Keep mobile content compact: show expertise titles with details available in
+  dialogs, without visible numbering; use small skill cards. Project covers without
+  images use a solid color without a repeated title or gradient.
+- In the light theme, use asphalt gray for Contact and the footer; the page
+  background gradually darkens toward the bottom. Keep the hero's Contact link
+  legible against the background.
+- Preserve pinch zoom and prevent horizontal page overflow on mobile. The cloud
+  canvas must use viewport layout dimensions rather than its high-resolution
+  drawing buffer; keep full-bleed backgrounds within the viewport. The skydiver
+  is hidden on narrow screens.

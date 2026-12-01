@@ -2,7 +2,7 @@ export function ProjectCover({ project, dialog = false }) {
   if (project.image) {
     return (
       <img
-        className={dialog ? 'project-dialog-art' : 'project-art'}
+        className={`${dialog ? 'project-dialog-art' : 'project-art'}${project.containImages ? ' project-image--contain' : ''}`}
         src={project.image}
         alt=""
       />

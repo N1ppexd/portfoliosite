@@ -10,6 +10,9 @@ import shifterCapsule from '../pictures/shifter-capsule.jpg'
 import swingSkateCapsule from '../pictures/swing-skate-capsule.gif'
 import turboDrugsCapsule from '../pictures/turbo-drugs-capsule.png'
 import kuoleCapsule from '../pictures/kuole-capsule.png'
+import nodeFlowNodes from '../pictures/nodeFlow/nodes.png'
+import nodeFlowFlowchart from '../pictures/nodeFlow/flowchart.png'
+import nodeFlowJson from '../pictures/nodeFlow/nodesJson.png'
 
 // Shifter gallery
 //import shifterGallery1 from '../pictures/Shifter/library_capsule_finalSeptember.png'
@@ -134,11 +137,25 @@ export const projectSections = [
     ],
   },
   {
-    id: 'mobileApps',
-    label: 'Mobile apps',
-    title: 'Mobile apps.',
-    description: 'Mobile applications I have developed.',
+    id: 'other-projects',
+    label: 'Other projects',
+    title: 'Other projects.',
+    description: 'Tools and other projects beyond games.',
     projects: [
+      {
+        title: 'nodeFlow',
+        smallDescription: 'An interactive node graph and flowchart visualization package.',
+        description:
+          'A TypeScript package for interactive node graphs and flowcharts, with a framework-agnostic canvas core and React components. It supports physics-driven graph layouts, flowchart auto-layout, and validation.',
+        stack: ['TypeScript', 'React', 'Canvas', 'Graph visualization'],
+        status: 'GitHub repository',
+        image: nodeFlowNodes,
+        gallery: [nodeFlowNodes, nodeFlowFlowchart, nodeFlowJson],
+        containImages: true,
+        url: 'https://n1ppexd.github.io/nodeFlow/',
+        urlLabel: 'Try browser demo',
+        repoLink: 'https://github.com/N1ppexd/nodeFlow',
+      },
       {
         title: 'Study app for my girlfriend',
         smallDescription: 'An application that helps with studying.',
@@ -208,6 +225,7 @@ export const projectSections = [
       }
     ]
   },
+  
 
   /*
   
