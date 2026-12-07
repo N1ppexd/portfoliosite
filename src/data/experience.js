@@ -1,14 +1,20 @@
 export const experience = [
-  [
-    'Ilta Games Oy',
-    'Founded for my solo project, Shifter and other side projects. Currently inactive.',
-  ],
-  [
-    'Seppo Gamesmiths Oy',
-    'Worked on various game development projects, gaining experience in both design and programming.'
-  ],
-  [
-    'Pelifarmi',
-    'Built four games in small teams, strengthening my collaboration skills. Getting Rid Of It began as one of my game ideas, and Froggy Daycare started there too.',
-  ],
+  {
+    name: 'Seppo Gamesmiths Oy',
+    role: 'Intern, 2026',
+    description:
+      'Updated and refactored the TypeScript Nakama backend of Fusion Guards, a live-service mobile game: improved performance, removed unused code and replaced overly complex systems with maintainable ones. I also created environment effects and lighting for Gathering, an art portfolio scene.',
+  },
+  {
+    name: 'Ilta Games Oy',
+    role: 'Founder',
+    description:
+      'My own company, founded for my solo game Shifter and other side projects. Currently inactive.',
+  },
+  {
+    name: 'Pelifarmi',
+    role: 'Game developer & game jam organizer',
+    description:
+      'Built four games in small teams and learned how to work well with artists, designers and other programmers. Getting Rid Of It was based on my game idea, and Froggy Daycare also started there. I helped organize the 2024 and 2025 Pelifarmi game jams.',
+  },
 ]

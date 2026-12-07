@@ -58,7 +58,7 @@ function App() {
           NH
         </a>
         <nav aria-label="Main navigation">
-          <a href="#involvements" aria-current={activeSection === 'involvements' ? 'page' : undefined}>Involvements</a>
+          <a href="#involvements" aria-current={activeSection === 'involvements' ? 'page' : undefined}>Showcase</a>
           <a href="#expertise" aria-current={activeSection === 'expertise' ? 'page' : undefined}>Expertise &amp; skills</a>
           <a href="#projects" aria-current={activeSection === 'projects' ? 'page' : undefined}>Projects</a>
           <a href="#contact" aria-current={activeSection === 'contact' ? 'page' : undefined}>Contact</a>

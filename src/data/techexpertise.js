@@ -5,13 +5,12 @@ export const expertiseAreas = [
 		description:
 			"I have a strong understanding of code patterns, architecture, and maintainable structure, especially in game development.",
 		details: [
-			"I have extensive experience designing and creating maintainable code. For example, while working on Shifter, I implemented systems in a way that kept the code clean and easy to understand," +
-			" making it easier to add new functionality without introducing unnecessary complexity.",
-			"I also pay attention to code readability and consistency, ensuring that the codebase remains approachable for both current and future team members.",
-			"I try to apply programming patterns and software design best practices to keep the code maintainable, scalable, and easy to understand.",
-			"This has been especially important in game development, where complex systems and interactions require a well-structured codebase." +
-			" When working with game designers, it is crucial to design code that supports quick adjustments and modifications to gameplay mechanics.",
-			"If this is not done correctly, the game can become nearly impossible to complete."
+			"While working on Shifter, I built its systems so that new features could be added without unnecessary complexity, keeping the code clean and easy to understand as the game grew.",
+			"I care about readability and consistency, so the codebase stays approachable for current and future team members.",
+			"I apply programming patterns and software design principles to keep code maintainable and scalable.",
+			"This matters most in game development, where many systems interact. Game designers need to adjust and tweak mechanics quickly," +
+			" and the code has to support that.",
+			"Without that structure, every change gets harder until the game becomes nearly impossible to finish."
 		],
 		topics: ["Code patterns", "Architecture", "Maintainability"],
 	},
@@ -19,15 +18,24 @@ export const expertiseAreas = [
 		number: "02",
 		title: "Agentic coding",
 		description:
-			"I use AI tools, such as agents and custom skills, to perform tasks more quickly and efficiently.",
+			"I build real software with AI agents while staying in charge of the design. My clearest example is nodeFlow, a graph and flowchart library with an AI backend that generates diagrams from a prompt.",
 		details: [
-			"I use AI tools to improve my workflow, automate repetitive tasks, and accelerate the prototyping process while ensuring that the final output remains under human control.",
-			"For example, I have used AI agents to generate prototypes and test ideas quickly, which has allowed me to iterate faster and focus on refining the final product."+
-			" I have also created custom AI skills for specific tasks, making the output from agent-assisted coding easier to understand and review.",
-			"nodeFlow is an example of a project I worked on using agentic coding: an interactive node graph and flowchart visualization package.",
+			"I use AI agents to speed up prototyping and automate repetitive work, while I stay in control of the architecture, the decisions and the final result.",
+			"{nodeFlow} is a TypeScript library for interactive node graphs, mind maps and flowcharts, with a framework-agnostic canvas core and thin React components." +
+			" It includes physics-driven and tree layouts, orthogonal link routing, flowchart validation and a step-by-step runner, plus Mermaid and DOT import and export.",
+			"To make agent-assisted work reliable, I kept an {AGENTS.md} in the repository that records the architecture, conventions, commands and known pitfalls, so every session starts with the context it needs." +
+			" I also wrote {custom skills} for recurring tasks, making the agent's output consistent and easier to review.",
+			"Every change had to pass {automated verification}: type checking, library and demo builds, tests for link routing and diagram formats, and UI checks in headless Chrome with Playwright." +
+			" I set clear boundaries for the agent, such as keeping the core free of DOM code and keeping the flowchart and physics code in separate bundles.",
+			"I also built {nodeFlowBackend}, a dependency-free Node.js server that takes a user's prompt and generates a {graph, mind map or flowchart} from it using any OpenAI-compatible language model." +
+			" The nodeFlow demo sends the prompt and mode to the backend, then parses the model's reply into nodeFlow's text format and draws it.",
+			"The backend validates its input, limits request size, restricts which sites may call it and returns clear errors, and it has its own tests. Its system prompt mirrors the format rules in the library, so generated diagrams load reliably.",
 		],
-		topics: ["Creative workflows", "Rapid prototyping", "Human-led results"],
-		repo: { url: "https://github.com/N1ppexd/nodeFlow", label: "View nodeFlow on GitHub" },
+		topics: ["AI agents", "Custom skills", "Automated verification", "LLM backend"],
+		links: [
+			{ url: "https://github.com/N1ppexd/nodeFlow", label: "View nodeFlow on GitHub" },
+			{ url: "https://n1ppexd.github.io/nodeFlow/", label: "Try the live demo" },
+		],
 	},
 	{
 		number: "03",
@@ -36,11 +44,10 @@ export const expertiseAreas = [
 			"I am skilled at analyzing complex problems and developing effective solutions.",
 		details: [
 			"I love difficult technical problems and solving them creatively.",
-			"For example, when I had to come up with a solution for how to make the frogs in Froggy Daycare behave the way they're supposed to, " + 
-			" While also making sure that adding new behavior, tasks and personalities would be as easy as possible.",
-			"This required me to think about frog states, their activities and how to design a system that could handle both current and future behaviors seamlessly.",
-			"For the FUSION GUARDS, I had to refactor huge amounts of code that was full of questionable design choices and technical debt, I had to implement new solutions" +
-			" in a way that improved the performance of the backend, and made old overly complex code more maintainable. I also got rid of old unused code and implemented better replacements."
+			"In Froggy Daycare, I had to make the frogs behave the way they're supposed to, while keeping it easy to add new behaviours, tasks and personalities later.",
+			"This meant thinking through frog states and activities, and designing a system that handles both current and future behaviours cleanly.",
+			"For Fusion Guards, I refactored large amounts of backend code full of questionable design choices and technical debt." +
+			" I implemented new solutions that improved the backend's performance, made overly complex code maintainable, and replaced unused code with better alternatives."
 			],
 		topics: ["Analytical thinking", "Solution development", "Decision making"],
 	},

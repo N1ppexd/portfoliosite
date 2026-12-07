@@ -1133,8 +1133,16 @@ h3 {
 .experience-term {
   font-weight: bold;
   font-size: 1.35rem;
-  align-items: center;
+  align-items: flex-start;
   display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.experience-role {
+  font-size: 0.95rem;
+  font-weight: normal;
+  opacity: 0.85;
 }
 
 .project-dialog-backdrop {

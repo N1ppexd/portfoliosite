@@ -5,9 +5,12 @@ function Experience({ experience }) {
     <section className="section experience" id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
       <dl>
-        {experience.map(([term, description]) => (
-          <div key={term}>
-            <dt className="experience-term">{term}</dt>
+        {experience.map(({ name, role, description }) => (
+          <div key={name}>
+            <dt className="experience-term">
+              {name}
+              {role && <span className="experience-role">{role}</span>}
+            </dt>
             <dd>{description}</dd>
           </div>
         ))}

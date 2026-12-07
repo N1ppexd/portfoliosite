@@ -47,7 +47,7 @@ export const projectSections = [
         title: 'Shifter',
         smallDescription: 'A gravity-shifting third-person roguelike.',
         description:
-          'A gravity-shifting third-person roguelike. I built systems for procedural and world-graph generation, saving and achievements, NPC behaviour, combat, parrying, and leaderboards.',
+          'A gravity-shifting third-person roguelike where the player can walk on walls in every direction. I built {procedural world-graph generation}, combat and parrying, NPC behaviour, saving, achievements and leaderboards.',
         stack: ['Unity', 'C#', 'Procedural generation', 'Combat systems'],
         status: 'In progress',
         image: shifterCapsule,
@@ -75,10 +75,10 @@ export const projectSections = [
     projects: [
       {
         title: 'Getting Rid Of It',
-        smallDescription: 'Get rid of a body without getting caught.',
+        smallDescription: 'Get rid of a body without getting caught. Based on my game idea.',
         description:
-          'Get rid of a body without getting caught. I created activities such as cleaning and chopping up a body, a dialogue system with tools for game writers, and a suspicion meter.',
-        stack: ['Game systems', 'Dialogue tools'],
+          'Get rid of a body without getting caught. The game started from my idea at Pelifarmi. I created activities such as cleaning and chopping up a body, a suspicion meter, and a {dialogue system with tools for game writers}.',
+        stack: ['Unity', 'C#', 'Dialogue tools', 'Game systems'],
         status: 'Play in browser',
         image: gettingRidOfItCapsule,
         url: 'https://n1ppe.itch.io/getting-rid-of-it',
@@ -88,7 +88,7 @@ export const projectSections = [
         title: 'Nuclear Fall',
         smallDescription: 'A browser game with procedural terrain generation on a hexagonal grid.',
         description:
-          'A browser game with procedural terrain generation on a hexagonal grid. I created roads between towns using {A* pathfinding}, a flexible dice simulator, and tile-triggered events.',
+          'A browser game with procedural terrain generation on a hexagonal grid. I shaped the terrain with Perlin noise, placed towns on flat ground and connected them with roads using {A* pathfinding} that avoids steep slopes. I also built a dice simulator that handles every combination of results, and tile-triggered events.',
         stack: ['Procedural generation', 'A* pathfinding', 'Hex grids'],
         status: 'Play in browser',
         image: nuclearFallCapsule,
@@ -116,9 +116,9 @@ export const projectSections = [
       },
       {
         title: 'Gathering',
-        smallDescription: 'A portfolio project I took part in at Seppo Gamesmiths.',
-        description: 'This is not a game but a portfolio project: an atmospheric scene created by four artists, with some assistance from programmers.'
-                      + ' For this project, I primarily contributed to the environment effects and lighting.',
+        smallDescription: 'An atmospheric art scene. I made the environment effects and lighting.',
+        description: 'Not a game but a portfolio project from Seppo Gamesmiths: an atmospheric scene created by four artists with help from programmers.'
+                      + ' I mainly worked on the environment effects and lighting.',
         stack: ['Unity', 'C#', 'Visual effects'],
         status: 'Windows executable',
         image: gatheringCapsule,
@@ -126,9 +126,9 @@ export const projectSections = [
       },
 
       {
-        title: 'Swing Skate (one of my first games)',
-        smallDescription: 'A skateboarding game with swinging mechanics.',
-        description: 'A skateboarding game with swinging mechanics.',
+        title: 'Swing Skate',
+        smallDescription: 'One of my first games: skateboarding with swinging mechanics.',
+        description: 'One of my first games: a skateboarding game with swinging mechanics.',
         stack: ['Unity', 'C#', 'Physics'],
         status: 'Windows executable',
         image: swingSkateCapsule,
@@ -144,10 +144,11 @@ export const projectSections = [
     projects: [
       {
         title: 'nodeFlow',
-        smallDescription: 'An interactive node graph and flowchart visualization package.',
+        smallDescription: 'Interactive graphs, mind maps and flowcharts, generated from a prompt with AI.',
         description:
-          'A TypeScript package for interactive node graphs and flowcharts, with a framework-agnostic canvas core and React components. It supports physics-driven graph layouts, flowchart auto-layout, and validation.',
-        stack: ['TypeScript', 'React', 'Canvas', 'Graph visualization'],
+          'A TypeScript package for interactive node graphs, mind maps and flowcharts, with a framework-agnostic canvas core and React components. It supports physics-driven and tree layouts, flowchart auto-layout with routed links, validation, and Mermaid and DOT export. \n' +
+          'I built it with {agentic coding}, and wrote a separate {Node.js backend that turns a text prompt into a graph, mind map or flowchart} using a language model.',
+        stack: ['TypeScript', 'React', 'Canvas', 'Node.js', 'LLM integration', 'Agentic coding'],
         status: 'GitHub repository',
         image: nodeFlowNodes,
         gallery: [nodeFlowNodes, nodeFlowFlowchart, nodeFlowJson],
@@ -157,18 +158,18 @@ export const projectSections = [
         repoLink: 'https://github.com/N1ppexd/nodeFlow',
       },
       {
-        title: 'Study app for my girlfriend',
-        smallDescription: 'An application that helps with studying.',
-        description: 'An application that helps with studying. \nIt includes the ability to add courses, set deadlines, and track progress. \n' +
-        'It also includes an {AI-powered} feature that creates Markdown notes {from pictures of handwritten notes.}',
+        title: 'Study helper app',
+        smallDescription: 'A mobile app for tracking courses and deadlines, with AI-powered notes.',
+        description: 'A mobile study helper I built for my girlfriend. It lets you add courses, set deadlines and track progress. \n' +
+        'An upcoming {AI-powered} feature turns {photos of handwritten notes into Markdown notes}.',
         stack: ['React Native', 'TypeScript', 'Expo',  'AI features'],
         status: 'Private app',
         image: '', // Add the image import and path here
       },
       {
-        title: 'Skydive Application',
-        smallDescription: 'An application to assist with skydiving activities.',
-        description: 'An application to assist with skydiving activities. \nIt includes the ability to track jumps, see the jump weather, see jump history, etc.',
+        title: 'Skydiving app',
+        smallDescription: 'A team school project for logging jumps and checking jump weather.',
+        description: 'A mobile app for skydivers, made as a team school project. It logs jumps, shows jump history and displays the jump weather.',
         stack: ['React Native', 'TypeScript', 'Expo'],
         status: 'GitHub repository / school project',
         image: '', // Add the image import and path here
@@ -204,10 +205,10 @@ export const projectSections = [
       {
         title: 'Kuole!',
         smallDescription: 'Die quickly! Developed alone in 48 hours during a game jam in the summer of 2023.',
-        description: 'In this game, your objective is to die as quickly as possible. You play as a head running around a planet with a scythe. Developed in 48 hours during a game jam.'+
-                      ' For this game, I created a planetary gravity system using the normal vector of the surface.' +
-                      ' I kept the character in the same orientation by taking its forward vector, calculating the cross product with the surface normal to get the right vector,' +
-                      ' and rotating the character around the right vector by the angle between the forward vector and the surface normal.',
+        description: 'Your objective is to die as quickly as possible. You play as a head running around a planet with a scythe. I made it alone in 48 hours for the GMTK Game Jam.'+
+                      ' I built a {planetary gravity system} that pulls the character along the surface normal.' +
+                      ' To keep the character upright, I take the cross product of its forward vector and the surface normal to get its right vector,' +
+                      ' then rotate it around that axis by the angle between the forward vector and the normal.',
         stack: ['Unity', 'C#', 'Planetary gravity'],
         status: 'GMTK Game jam',
         image: kuoleCapsule,

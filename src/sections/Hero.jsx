@@ -12,14 +12,12 @@ function Hero() {
           <span aria-hidden="true" className="hero-title__glitch hero-title__glitch--blue">{name}</span>
         </h1>
         <p className="hero-copy">
-          Many years of experience programming and making games.
-          Highly interested in other areas of technology and software development.
+          Game developer and problem solver. I've been building games in Unity since
+          I was 13, from gameplay systems and procedural generation to live-service backends.
         </p>
         <p className="hero-copy">
-          Studying for a bachelor's degree in Information Technology since January 2024.
-        </p>
-        <p className="hero-copy">
-           I'm starting my last year of studies in January of 2027.
+          I study Information Technology at Oulu University of Applied Sciences and start
+          my final year in January 2027. I'm open to engineering work in games and beyond.
         </p>
         <p className="email-link">
           <a href="mailto:niilohanni@gmail.com">
