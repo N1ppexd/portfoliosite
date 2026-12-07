@@ -1392,6 +1392,118 @@ h3 {
   --feature-radius: 1rem;
 }
 
+.involvement-carousel[data-project-theme='nodeflow'] .involvement-card__content,
+.involvement-carousel[data-project-theme='nodeflow'] .involvement-media {
+  position: relative;
+  z-index: 1;
+}
+
+/* Node clusters on the card border; each SVG's middle line sits on the border. */
+.nodeflow-decor {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 0;
+}
+
+.nodeflow-decor__cluster {
+  height: 48px;
+  overflow: visible;
+  position: absolute;
+}
+
+.nodeflow-decor__cluster--top-left {
+  left: 2.5rem;
+  top: -24px;
+  width: 132px;
+}
+
+.nodeflow-decor__cluster--top-right {
+  height: 60px;
+  right: 3rem;
+  top: -24px;
+  width: 170px;
+}
+
+.nodeflow-decor__cluster--bottom-right {
+  bottom: -24px;
+  right: 16%;
+  width: 176px;
+}
+
+.nodeflow-decor__cluster--bottom-left {
+  bottom: -24px;
+  left: 36%;
+  width: 96px;
+}
+
+.nodeflow-decor__link,
+.nodeflow-decor__flow {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nodeflow-decor__link {
+  stroke: rgb(196 181 253 / 55%);
+  stroke-width: 1.5;
+}
+
+.nodeflow-decor__flow {
+  stroke: #f4f2ff;
+  stroke-dasharray: 3 14;
+  stroke-width: 2;
+  opacity: 0;
+}
+
+/* A ring in the card colour separates each node from the border line. */
+.nodeflow-decor__node {
+  paint-order: stroke;
+  stroke: #14152b;
+  stroke-width: 4;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nodeflow-decor__flow {
+    animation: nodeflow-flow 1.6s linear infinite;
+    opacity: 0.7;
+  }
+
+  .nodeflow-decor__node--pulse {
+    animation: nodeflow-pulse 3.2s ease-in-out infinite;
+  }
+
+  .nodeflow-decor__cluster--top-right .nodeflow-decor__node--pulse { animation-delay: -1.1s; }
+  .nodeflow-decor__cluster--bottom-right .nodeflow-decor__node--pulse { animation-delay: -2.2s; }
+}
+
+@keyframes nodeflow-flow {
+  to { stroke-dashoffset: -17; }
+}
+
+@keyframes nodeflow-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+@media (max-width: 640px) {
+  /* Narrow cards keep only the clusters that fit without crowding. */
+  .nodeflow-decor__cluster--top-left,
+  .nodeflow-decor__cluster--bottom-left {
+    display: none;
+  }
+
+  .nodeflow-decor__cluster--top-right {
+    right: 1.25rem;
+  }
+
+  .nodeflow-decor__cluster--bottom-right {
+    right: 1.25rem;
+  }
+}
+
 .involvement-carousel[data-project-theme='nodeflow'] .involvement-media {
   border-color: rgb(196 181 253 / 45%);
 }

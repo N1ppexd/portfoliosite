@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronIcon } from '../components/ChevronIcon.jsx'
 import { useSwipe } from '../components/useSwipe.js'
+import { NodeFlowDecor } from '../components/NodeFlowDecor.jsx'
 
 const ROTATION_DELAY = 10_000
 
@@ -165,6 +166,7 @@ function Involvements({ involvements }) {
           {...swipeHandlers}
           role="group"
         >
+          {activeInvolvement.theme === 'nodeflow' && <NodeFlowDecor />}
           <div className="involvement-card__content">
             <p className="project-status">{activeInvolvement.status ?? 'Featured project'}</p>
             <h3>

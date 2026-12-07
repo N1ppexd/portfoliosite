@@ -23,7 +23,7 @@ function About() {
             refactoring the Nakama backend for Fusion Guards, a live-service mobile game.
           </p>
           <p>
-            I helped organize the 2024 and 2025 Pelifarmi game jams, and built a Discord bot
+            After my time at Pelifarmi, I helped organize its 2024 and 2025 game jams, and built a Discord bot
             that tracked who was in the building so everyone could be accounted for in case of a fire.
           </p>
           <p>

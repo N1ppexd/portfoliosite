@@ -69,13 +69,40 @@ https://n1ppe.itch.io/nuclear-fall
 
 https://n1ppe.itch.io/alien-rescue
 
+# Other projects
 
+nodeFlow, a recent project I have been building:
+https://github.com/N1ppexd/nodeFlow (live demo: https://n1ppexd.github.io/nodeFlow/)
+    -TypeScript library for interactive node graphs, mind maps and flowcharts:
+     framework-agnostic canvas core, thin React components
+    -Built with agentic coding: an AGENTS.md with architecture and gotchas, custom skills,
+     and verification by typecheck, builds, tests and headless-Chrome UI checks
+    -nodeFlowBackend: a dependency-free Node.js server that turns a user's prompt into a
+     graph, mind map or flowchart with any OpenAI-compatible model. The repo is private,
+     so describe it on the site without linking it.
+
+Study helper app (React Native, Expo): courses, deadlines, progress; upcoming AI feature
+turns photos of handwritten notes into Markdown notes. Private, no link.
+
+Skydiving app: team school project for logging jumps and checking jump weather.
 
 # experience
 
 Ilta Games Oy, My own company I made for my solo project Shifter, currently not active due to lack of funding and time.
 Pelifarmi, We made 4 games in small teams, I learned to work together. In pelifarmi one of my ideas for a game that was made was getting rid of it.
 Froggy daycare also got started from there.
+My role at Pelifarmi was Game Programmer. After leaving Pelifarmi, I helped organize
+the 2024 and 2025 Pelifarmi game jams.
+
+# Writing site content
+
+- Build every claim from this file, the existing site, or my repositories. Ask me for
+  missing facts (dates, official names, numbers) and leave a gap until I answer.
+  Still unconfirmed: the Umeå conference's official name.
+- Write for recruiters: what I built, with which tools, and the outcome. Use professional
+  project titles ("Study helper app") and keep personal context in the description.
+- Showcase, project, expertise, skill and experience text lives in `src/data/`; Hero,
+  About and Contact text lives in their section components.
 
 # Portfolio design and interactions
 
@@ -89,7 +116,8 @@ Froggy daycare also got started from there.
   pausing rotation and disabling automatic video playback.
 - Keep each showcase theme distinct: Shifter is dark with animated, upright red
   rectangular glitches that also affect its title; nodeFlow (labelled "Recent project")
-  is a dark editor canvas with a dot grid and violet accent; Fusion Guards is mechanical;
+  is a dark editor canvas with a dot grid, violet accent and small node clusters
+  linked along its border; Fusion Guards is mechanical;
   Froggy Daycare is soft and pastel. Avoid horizontal or diagonal glitch lines,
   excess red, and surrounding gradients on the Fusion and Froggy cards. The hero
   also has a glitch effect. Decorative effects must not obstruct controls or add
@@ -108,3 +136,25 @@ Froggy daycare also got started from there.
   canvas must use viewport layout dimensions rather than its high-resolution
   drawing buffer; keep full-bleed backgrounds within the viewport. The skydiver
   is hidden on narrow screens.
+- The hero name's glitch is elegant: red and blue copies behind the name softly drift
+  apart and settle every few seconds while the name itself stays crisp.
+- Keep text on the nodeFlow card on a solid background: its dot grid fades in only
+  behind the screenshot and is off on narrow screens.
+
+# Motion
+
+- Gate every animation behind `prefers-reduced-motion: no-preference`; with reduced
+  motion the page is static and fully visible.
+- Scroll reveals use `[data-reveal]` with `src/components/useReveal.js`. Put it only on
+  elements whose className React never changes (a re-render drops `is-revealed`) and
+  never on an ancestor of a fixed-position dialog (the reveal transform would trap it).
+- Card cascades use `animation-fill-mode: backwards` so hover transforms keep working.
+- The theme switch spreads the new theme in a circle from the toggle via the View
+  Transitions API, falling back to an instant switch.
+
+# Verifying changes
+
+Run `npm run lint` and `npm run build`, then check UI changes in headless Chrome with
+Playwright (`/usr/bin/google-chrome`, `--no-sandbox`) at desktop and 390px widths,
+including horizontal overflow and reduced motion. Playwright is installed in user
+site-packages, so run its scripts with plain `python3`, not `python3 -I`.
