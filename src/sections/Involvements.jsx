@@ -104,14 +104,15 @@ function Involvements({ involvements }) {
       id="involvements"
       ref={sectionRef}
     >
-      <h2 id="involvements-title">Showcase.</h2>
-      <p className="involvements-intro">
+      <h2 data-reveal id="involvements-title">Showcase.</h2>
+      <p className="involvements-intro" data-reveal>
         A few of the larger games, teams and tools I have worked on.
       </p>
       <div
         aria-label="Featured projects"
         aria-roledescription="carousel"
         className="involvement-carousel"
+        data-reveal
         data-project-theme={activeInvolvement.theme}
         onBlurCapture={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) {

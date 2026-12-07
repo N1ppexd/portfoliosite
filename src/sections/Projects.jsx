@@ -137,9 +137,7 @@ function Projects({ sections }) {
       }}
       onClickCapture={() => setInteractionCount((count) => count + 1)}
     >
-      <div
-        className="projects-panel"
-      >
+      <div className="projects-panel" data-reveal>
         <div className="section-intro">
           <div>
             <h2 id="projects-title">{activeSection.title}</h2>

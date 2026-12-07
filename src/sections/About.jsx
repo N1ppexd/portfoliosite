@@ -1,8 +1,8 @@
 function About() {
   return (
     <section className="section about" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">I love technology.</h2>
-      <div className="about-content">
+      <h2 data-reveal id="about-title">I love technology.</h2>
+      <div className="about-content" data-reveal>
         <div className="about-card">
           
           <p>
