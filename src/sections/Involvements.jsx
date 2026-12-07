@@ -106,7 +106,7 @@ function Involvements({ involvements }) {
     >
       <h2 id="involvements-title">Showcase.</h2>
       <p className="involvements-intro">
-        A few of the larger games and teams I have contributed to.
+        A few of the larger games, teams and tools I have worked on.
       </p>
       <div
         aria-label="Featured projects"
@@ -165,7 +165,7 @@ function Involvements({ involvements }) {
           role="group"
         >
           <div className="involvement-card__content">
-            <p className="project-status">Featured project</p>
+            <p className="project-status">{activeInvolvement.status ?? 'Featured project'}</p>
             <h3>
               {activeInvolvement.title}
               {activeInvolvement.theme === 'shifter' && (
@@ -176,14 +176,26 @@ function Involvements({ involvements }) {
               )}
             </h3>
             <p>{activeInvolvement.description}</p>
-            <a
-              className="involvement-card__link"
-              href={activeInvolvement.url}
-              rel="noreferrer"
-              target="_blank"
-            >
-              Explore project <span aria-hidden="true">↗</span>
-            </a>
+            <div className="involvement-card__links">
+              <a
+                className="involvement-card__link"
+                href={activeInvolvement.url}
+                rel="noreferrer"
+                target="_blank"
+              >
+                {activeInvolvement.urlLabel ?? 'Explore project'} <span aria-hidden="true">↗</span>
+              </a>
+              {activeInvolvement.repoUrl && (
+                <a
+                  className="involvement-card__link"
+                  href={activeInvolvement.repoUrl}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  View on GitHub <span aria-hidden="true">↗</span>
+                </a>
+              )}
+            </div>
           </div>
           <div className="involvement-media">
             {activeInvolvement.media.type === 'video' ? (

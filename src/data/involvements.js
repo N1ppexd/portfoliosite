@@ -1,5 +1,6 @@
 
 import froggyDaycareCapsule from '../pictures/froggy-daycare-capsule.jpg'
+import nodeFlowDemo from '../pictures/nodeFlow/demo.png'
 
 export const involvements = [
   {
@@ -14,6 +15,21 @@ export const involvements = [
       src: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1683390/extras/e6b82e94ac7b00b60d4582b20978ed85.mp4?t=1787417454',
       poster: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256964023/movie.293x165.jpg?t=1700425725',
       alt: 'Shifter gameplay video',
+    },
+  },
+  {
+    title: "nodeFlow",
+    theme: 'nodeflow',
+    status: 'Recent project',
+    description:
+      "A recent project I have been building: a TypeScript library for interactive node graphs, mind maps and flowcharts. I made it with agentic coding, and built a Node.js backend that turns a text prompt into a graph, mind map or flowchart using a language model.",
+    url: "https://n1ppexd.github.io/nodeFlow/",
+    urlLabel: 'Try the live demo',
+    repoUrl: "https://github.com/N1ppexd/nodeFlow",
+    media: {
+      type: 'image',
+      src: nodeFlowDemo,
+      alt: 'nodeFlow demo editing a flowchart with a decision node and labelled Yes and No branches',
     },
   },
   {

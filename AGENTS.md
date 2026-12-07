@@ -88,7 +88,8 @@ Froggy daycare also got started from there.
   suspend automatic rotation during interaction. Respect reduced motion, including
   pausing rotation and disabling automatic video playback.
 - Keep each showcase theme distinct: Shifter is dark with animated, upright red
-  rectangular glitches that also affect its title; Fusion Guards is mechanical;
+  rectangular glitches that also affect its title; nodeFlow (labelled "Recent project")
+  is a dark editor canvas with a dot grid and violet accent; Fusion Guards is mechanical;
   Froggy Daycare is soft and pastel. Avoid horizontal or diagonal glitch lines,
   excess red, and surrounding gradients on the Fusion and Froggy cards. The hero
   also has a glitch effect. Decorative effects must not obstruct controls or add

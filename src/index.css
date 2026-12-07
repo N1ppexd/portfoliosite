@@ -1374,6 +1374,27 @@ h3 {
   --feature-radius: 3rem;
 }
 
+/* nodeFlow: an editor canvas, dark ink with a dot grid and a violet accent. */
+.involvement-carousel[data-project-theme='nodeflow'] {
+  --feature-background: #14152b;
+  --feature-accent: #c4b5fd;
+  --feature-title: #f4f2ff;
+  --feature-copy: #dcd8f5;
+  /* The text side stays solid; the dot grid fades in behind the screenshot only. */
+  --feature-pattern:
+    linear-gradient(90deg, #14152b 0 45%, rgb(20 21 43 / 0%) 62%),
+    radial-gradient(circle, rgb(196 181 253 / 16%) 1px, transparent 1.6px) 0 0 / 1.4rem 1.4rem;
+  --feature-radius: 1rem;
+}
+
+.involvement-carousel[data-project-theme='nodeflow'] .involvement-media {
+  border-color: rgb(196 181 253 / 45%);
+}
+
+.involvement-carousel[data-project-theme='nodeflow'] .involvement-media img {
+  background: #16171c;
+}
+
 .involvement-carousel__controls,
 .involvement-carousel__navigation {
   align-items: center;
@@ -1589,6 +1610,13 @@ h3 {
   height: 100%;
   object-fit: contain;
   width: 100%;
+}
+
+.involvement-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: auto;
 }
 
 .involvement-card__link {
@@ -2013,6 +2041,11 @@ footer a {
   .involvement-card {
     gap: 1.5rem;
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Stacked layout puts text over the whole card width, so drop the dot grid. */
+  .involvement-carousel[data-project-theme='nodeflow'] {
+    --feature-pattern: none;
   }
 
   .project-grid {
