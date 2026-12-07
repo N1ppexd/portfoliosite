@@ -82,7 +82,7 @@ export default function TechnicalExpertise({ expertiseAreas, skills }) {
 
 	return (
 		<section className="technical-expertise" id="expertise" aria-labelledby="expertise-title">
-			<div className="technical-expertise__inner">
+			<div className="technical-expertise__inner" data-reveal>
 				<header className="technical-expertise__header" id="skills">
 					<h2 id="expertise-title" ref={headingRef} tabIndex={-1}>Technical expertise &amp; skills</h2>
 					<p className="technical-expertise__intro">

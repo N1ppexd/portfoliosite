@@ -1,4 +1,5 @@
 import ProceduralGraph from '../ProceduralGraph.jsx'
+import { renderInlineHighlight } from '../renderInlineHighlight.jsx'
 
 export default function ExpertiseDialog({ selectedArea, closeDetails, closeButtonRef }) {
 
@@ -28,7 +29,7 @@ export default function ExpertiseDialog({ selectedArea, closeDetails, closeButto
                     <p className="project-status">Technical expertise</p>
                     <h3 id="expertise-details-title">{selectedArea.title}</h3>
                     {selectedArea.details.map((detail) => (
-                        <p key={detail}>{detail}</p>
+                        <p key={detail}>{renderInlineHighlight(detail)}</p>
                     ))}
                     {selectedArea.title === 'Procedural generation' && (
                         <div className="project-dialog-content">
@@ -49,11 +50,19 @@ export default function ExpertiseDialog({ selectedArea, closeDetails, closeButto
                             <li key={topic}>{topic}</li>
                         ))}
                     </ul>
-                    {selectedArea.repo && (
+                    {selectedArea.links?.length > 0 && (
                         <div className="project-dialog-links">
-                            <a className="button button-secondary" href={selectedArea.repo.url} rel="noreferrer" target="_blank">
-                                {selectedArea.repo.label} <span aria-hidden="true">↗</span>
-                            </a>
+                            {selectedArea.links.map((link, index) => (
+                                <a
+                                    className={`button${index > 0 ? ' button-secondary' : ''}`}
+                                    href={link.url}
+                                    key={link.url}
+                                    rel="noreferrer"
+                                    target="_blank"
+                                >
+                                    {link.label} <span aria-hidden="true">↗</span>
+                                </a>
+                            ))}
                         </div>
                     )}
                 </div>

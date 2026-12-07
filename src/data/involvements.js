@@ -1,12 +1,13 @@
 
 import froggyDaycareCapsule from '../pictures/froggy-daycare-capsule.jpg'
+import nodeFlowDemo from '../pictures/nodeFlow/demo.png'
 
 export const involvements = [
   {
     title: "Shifter",
     theme: 'shifter',
     description:
-      "My solo game project under Ilta Games Oy, where I built core gameplay and systems including procedural generation, combat, and saving.",
+      "A gravity-shifting third-person roguelike and my solo project under Ilta Games Oy. I built its core systems: procedural world-graph generation, combat and parrying, NPC behaviour, saving, achievements and leaderboards.",
     url: "https://store.steampowered.com/app/1683390/Shifter/",
     media: {
       type: 'video',
@@ -17,10 +18,25 @@ export const involvements = [
     },
   },
   {
+    title: "nodeFlow",
+    theme: 'nodeflow',
+    status: 'Recent project',
+    description:
+      "A recent project I have been building: a TypeScript library for interactive node graphs, mind maps and flowcharts. I made it with agentic coding, and built a Node.js backend that turns a text prompt into a graph, mind map or flowchart using a language model.",
+    url: "https://n1ppexd.github.io/nodeFlow/",
+    urlLabel: 'Try the live demo',
+    repoUrl: "https://github.com/N1ppexd/nodeFlow",
+    media: {
+      type: 'image',
+      src: nodeFlowDemo,
+      alt: 'nodeFlow demo editing a flowchart with a decision node and labelled Yes and No branches',
+    },
+  },
+  {
     title: "Fusion Guards",
     theme: 'fusion',
     description:
-      "A live-service game I worked on during my internship at Seppo Gamesmiths Oy, updating and refactoring its Nakama backend.",
+      "A live-service mobile game I worked on as an intern at Seppo Gamesmiths Oy. I updated and refactored its Nakama backend in TypeScript, improving performance and cleaning up technical debt.",
     url: "https://play.google.com/store/apps/details?id=com.janeious.fusionguardslive",
     media: {
       type: 'image',
@@ -32,7 +48,7 @@ export const involvements = [
     title: "Froggy Daycare",
     theme: 'froggy',
     description:
-      "A team project that began at Pelifarmi. I developed frog behaviour, needs and state-machine systems, as well as a VR test version.",
+      "A frog daycare game made by a team that began at Pelifarmi. I built the frogs' behaviour: a state machine, needs such as hunger and hygiene, and a virtual reality version.",
     url: "https://store.steampowered.com/app/4521720/Froggy_Daycare/",
     media: {
       type: 'image',

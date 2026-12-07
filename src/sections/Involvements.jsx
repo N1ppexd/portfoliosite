@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronIcon } from '../components/ChevronIcon.jsx'
 import { useSwipe } from '../components/useSwipe.js'
+import { NodeFlowDecor } from '../components/NodeFlowDecor.jsx'
 
 const ROTATION_DELAY = 10_000
 
@@ -104,14 +105,15 @@ function Involvements({ involvements }) {
       id="involvements"
       ref={sectionRef}
     >
-      <h2 id="involvements-title">Showcase.</h2>
-      <p className="involvements-intro">
-        A few of the larger games and teams I have contributed to.
+      <h2 data-reveal id="involvements-title">Showcase.</h2>
+      <p className="involvements-intro" data-reveal>
+        A few of the larger games, teams and tools I have worked on.
       </p>
       <div
         aria-label="Featured projects"
         aria-roledescription="carousel"
         className="involvement-carousel"
+        data-reveal
         data-project-theme={activeInvolvement.theme}
         onBlurCapture={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) {
@@ -164,8 +166,9 @@ function Involvements({ involvements }) {
           {...swipeHandlers}
           role="group"
         >
+          {activeInvolvement.theme === 'nodeflow' && <NodeFlowDecor />}
           <div className="involvement-card__content">
-            <p className="project-status">Featured project</p>
+            <p className="project-status">{activeInvolvement.status ?? 'Featured project'}</p>
             <h3>
               {activeInvolvement.title}
               {activeInvolvement.theme === 'shifter' && (
@@ -176,14 +179,26 @@ function Involvements({ involvements }) {
               )}
             </h3>
             <p>{activeInvolvement.description}</p>
-            <a
-              className="involvement-card__link"
-              href={activeInvolvement.url}
-              rel="noreferrer"
-              target="_blank"
-            >
-              Explore project <span aria-hidden="true">↗</span>
-            </a>
+            <div className="involvement-card__links">
+              <a
+                className="involvement-card__link"
+                href={activeInvolvement.url}
+                rel="noreferrer"
+                target="_blank"
+              >
+                {activeInvolvement.urlLabel ?? 'Explore project'} <span aria-hidden="true">↗</span>
+              </a>
+              {activeInvolvement.repoUrl && (
+                <a
+                  className="involvement-card__link"
+                  href={activeInvolvement.repoUrl}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  View on GitHub <span aria-hidden="true">↗</span>
+                </a>
+              )}
+            </div>
           </div>
           <div className="involvement-media">
             {activeInvolvement.media.type === 'video' ? (

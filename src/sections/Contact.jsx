@@ -1,12 +1,14 @@
 function Contact() {
   return (
     <section className="contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact me</h2>
-      <p>
-        Find me on GitHub to see what I'm working on and get in touch, or connect with me on LinkedIn.
+      <h2 data-reveal id="contact-title">Contact me</h2>
+      <p data-reveal>
+        Looking for an intern, a developer, or someone to solve a tricky problem? Send me an
+        email, see what I'm working on on GitHub, or connect with me on LinkedIn.
       </p>
       <a
         className="button button-light"
+        data-reveal
         href="https://github.com/N1ppexd"
         target="_blank"
         rel="noreferrer"
@@ -16,15 +18,15 @@ function Contact() {
 
       <a
         className="button button-light"
+        data-reveal
         href="mailto:niilohanni@gmail.com"
-        target="_blank"
-        rel="noreferrer"
       >
-        Send Email <span aria-hidden="true">↗</span>
+        Send email
       </a>
 
       <a
         className="button button-light"
+        data-reveal
         href="https://www.linkedin.com/in/niilo-hanni-992518257/"
         target="_blank"
         rel="noreferrer"

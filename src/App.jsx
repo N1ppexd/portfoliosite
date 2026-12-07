@@ -4,6 +4,8 @@ import { involvements } from './data/involvements.js'
 import { skills } from './data/skills.js'
 import { expertiseAreas } from './data/techexpertise.js'
 import { useEffect, useState } from 'react'
+import { flushSync } from 'react-dom'
+import { useReveal } from './components/useReveal.js'
 import About from './sections/About.jsx'
 import Contact from './sections/Contact.jsx'
 import Clouds from './components/Clouds.jsx'
@@ -21,6 +23,32 @@ function App() {
 
   const [activeSection, setActiveSection] = useState(null)
   const [isDarkMode, setIsDarkMode] = useState(false)
+  useReveal()
+
+  const toggleTheme = (event) => {
+    const nextDarkMode = !isDarkMode
+    const applyTheme = () => {
+      document.documentElement.dataset.theme = nextDarkMode ? 'dark' : 'light'
+      flushSync(() => setIsDarkMode(nextDarkMode))
+    }
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (!document.startViewTransition || reducedMotion) {
+      applyTheme()
+      return
+    }
+
+    // The new theme spreads in a circle from the switch until it covers the viewport.
+    const { left, top, width, height } = event.currentTarget.getBoundingClientRect()
+    const x = left + width / 2
+    const y = top + height / 2
+    const radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y))
+    const rootStyle = document.documentElement.style
+    rootStyle.setProperty('--theme-x', `${x}px`)
+    rootStyle.setProperty('--theme-y', `${y}px`)
+    rootStyle.setProperty('--theme-radius', `${radius}px`)
+    document.startViewTransition(applyTheme)
+  }
 
   useEffect(() => {
     document.documentElement.dataset.theme = isDarkMode ? 'dark' : 'light'
@@ -58,7 +86,7 @@ function App() {
           NH
         </a>
         <nav aria-label="Main navigation">
-          <a href="#involvements" aria-current={activeSection === 'involvements' ? 'page' : undefined}>Involvements</a>
+          <a href="#involvements" aria-current={activeSection === 'involvements' ? 'page' : undefined}>Showcase</a>
           <a href="#expertise" aria-current={activeSection === 'expertise' ? 'page' : undefined}>Expertise &amp; skills</a>
           <a href="#projects" aria-current={activeSection === 'projects' ? 'page' : undefined}>Projects</a>
           <a href="#contact" aria-current={activeSection === 'contact' ? 'page' : undefined}>Contact</a>
@@ -69,13 +97,14 @@ function App() {
           role="switch"
           aria-label={`Switch to ${isDarkMode ? 'light' : 'dark'} mode`}
           aria-checked={isDarkMode}
-          onClick={() => setIsDarkMode(current => !current)}
+          onClick={toggleTheme}
         >
           <span className="theme-switch__track" aria-hidden="true">
             <span className="theme-switch__knob" />
           </span>
           <span className="theme-switch__label">{isDarkMode ? 'Dark' : 'Light'}</span>
         </button>
+        <div aria-hidden="true" className="scroll-progress" />
       </header>
 
       <Skydiving />
