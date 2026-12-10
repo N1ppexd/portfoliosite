@@ -147,15 +147,17 @@ export const projectSections = [
         smallDescription: 'Interactive graphs, mind maps and flowcharts, generated from a prompt with AI.',
         description:
           'A TypeScript package for interactive node graphs, mind maps and flowcharts, with a framework-agnostic canvas core and React components. It supports physics-driven and tree layouts, flowchart auto-layout with routed links, validation, and Mermaid and DOT export. \n' +
+          'I {published it on npm} as @n1ppe/nodeflow, with ESM and CommonJS builds, type definitions and a release check that typechecks, tests, builds and validates the package before every publish. \n' +
           'I built it with {agentic coding}, and wrote a separate {Node.js backend that turns a text prompt into a graph, mind map or flowchart} using a language model.',
-        stack: ['TypeScript', 'React', 'Canvas', 'Node.js', 'LLM integration', 'Agentic coding'],
-        status: 'GitHub repository',
+        stack: ['TypeScript', 'React', 'Canvas', 'npm package', 'Node.js', 'LLM integration', 'Agentic coding'],
+        status: 'Published on npm',
         image: nodeFlowNodes,
         gallery: [nodeFlowNodes, nodeFlowFlowchart, nodeFlowJson],
         containImages: true,
         url: 'https://n1ppexd.github.io/nodeFlow/',
         urlLabel: 'Try browser demo',
         repoLink: 'https://github.com/N1ppexd/nodeFlow',
+        npmLink: 'https://www.npmjs.com/package/@n1ppe/nodeflow',
       },
       {
         title: 'Study helper app',

@@ -591,6 +591,16 @@ h1 span {
   z-index: 1;
 }
 
+.hero-github {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.4rem;
+}
+
+.hero-github svg {
+  flex-shrink: 0;
+}
+
 :root:not([data-theme='dark']) .hero-actions .text-link {
   color: #fff;
   text-decoration: underline;
@@ -631,10 +641,8 @@ h1 span {
 }
 
 .about-content {
-  display: grid;
-  gap: 1.5rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: clamp(2rem, 4vw, 3rem);
+  max-width: 760px;
 }
 
 .about-card {
@@ -1729,6 +1737,22 @@ h3 {
   width: 100%;
 }
 
+.involvement-card__install {
+  background: rgb(0 0 0 / 28%);
+  border: 1px solid color-mix(in srgb, var(--feature-accent) 35%, transparent);
+  border-radius: 0.4rem;
+  color: var(--feature-title);
+  font-size: 0.8rem;
+  margin-bottom: 1.25rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 0.45rem 0.7rem;
+}
+
+.involvement-card__install span {
+  color: var(--feature-accent);
+}
+
 .involvement-card__links {
   display: flex;
   flex-wrap: wrap;
@@ -2110,7 +2134,6 @@ footer a {
     width: min(100%, 82vw, 390px);
   }
 
-  .about-content,
   .section-intro,
   .technical-expertise__grid,
   .experience dl > div {

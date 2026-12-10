@@ -231,7 +231,7 @@ function Projects({ sections }) {
                   ))}
                 </ul>
               )}
-              {(selectedProject.url || selectedProject.repoLink) && (
+              {(selectedProject.url || selectedProject.repoLink || selectedProject.npmLink) && (
                 <div className="project-dialog-links">
                   {selectedProject.url && (
                     <a
@@ -251,6 +251,16 @@ function Projects({ sections }) {
                       target="_blank"
                     >
                       Public repo <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                  {selectedProject.npmLink && (
+                    <a
+                      className="button button-secondary"
+                      href={selectedProject.npmLink}
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      npm package <span aria-hidden="true">↗</span>
                     </a>
                   )}
                 </div>

@@ -75,6 +75,9 @@ nodeFlow, a recent project I have been building:
 https://github.com/N1ppexd/nodeFlow (live demo: https://n1ppexd.github.io/nodeFlow/)
     -TypeScript library for interactive node graphs, mind maps and flowcharts:
      framework-agnostic canvas core, thin React components
+    -Published on npm as @n1ppe/nodeflow (https://www.npmjs.com/package/@n1ppe/nodeflow),
+     first released 2026-12-09: ESM and CommonJS builds with type definitions; prepublish
+     runs typecheck, tests, build and a package check
     -Built with agentic coding: an AGENTS.md with architecture and gotchas, custom skills,
      and verification by typecheck, builds, tests and headless-Chrome UI checks
     -nodeFlowBackend: a dependency-free Node.js server that turns a user's prompt into a
@@ -106,9 +109,9 @@ the 2024 and 2025 Pelifarmi game jams.
 
 # Portfolio design and interactions
 
-- Keep the page order: Hero, About, Showcase, Expertise & Skills, Projects, Experience, Contact.
-  The hero's "View my work" link leads to the showcase. About and Experience remain on
-  the page but are not links in the top navigation.
+- Keep the page order: Hero, Showcase, Expertise & Skills, Projects, Experience, Contact.
+  The hero's "View my work" link leads to the showcase. The About section is commented out
+  in `src/App.jsx` for now. Experience stays on the page but is not a link in the top navigation.
 - The showcase highlights larger projects one at a time, starting with Shifter.
   Show one large media item per project, preferring video when appropriate; Froggy
   Daycare uses its Steam capsule image. Keep the pause and navigation controls and
