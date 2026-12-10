@@ -17,10 +17,4 @@ export const experience = [
     description:
       'Built four games in small teams and learned how to work well with artists, designers and other programmers. Getting Rid Of It was based on my game idea, and Froggy Daycare also started there.',
   },
-  {
-    name: 'Pelifarmi game jams',
-    role: 'Organizer, 2024 and 2025',
-    description:
-      'After my time at Pelifarmi, I helped organize its 2024 and 2025 game jams.',
-  },
 ]

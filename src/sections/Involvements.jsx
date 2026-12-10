@@ -179,6 +179,11 @@ function Involvements({ involvements }) {
               )}
             </h3>
             <p>{activeInvolvement.description}</p>
+            {activeInvolvement.install && (
+              <code className="involvement-card__install">
+                <span aria-hidden="true">$ </span>{activeInvolvement.install}
+              </code>
+            )}
             <div className="involvement-card__links">
               <a
                 className="involvement-card__link"
@@ -196,6 +201,16 @@ function Involvements({ involvements }) {
                   target="_blank"
                 >
                   View on GitHub <span aria-hidden="true">↗</span>
+                </a>
+              )}
+              {activeInvolvement.npmUrl && (
+                <a
+                  className="involvement-card__link"
+                  href={activeInvolvement.npmUrl}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  View on npm <span aria-hidden="true">↗</span>
                 </a>
               )}
             </div>

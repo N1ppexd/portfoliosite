@@ -22,10 +22,12 @@ export const involvements = [
     theme: 'nodeflow',
     status: 'Recent project',
     description:
-      "A recent project I have been building: a TypeScript library for interactive node graphs, mind maps and flowcharts. I made it with agentic coding, and built a Node.js backend that turns a text prompt into a graph, mind map or flowchart using a language model.",
+      "A recent project I have been building: a TypeScript library for interactive node graphs, mind maps and flowcharts, now published on npm as @n1ppe/nodeflow. I made it with agentic coding, and built a Node.js backend that turns a text prompt into a graph, mind map or flowchart using a language model.",
     url: "https://n1ppexd.github.io/nodeFlow/",
     urlLabel: 'Try the live demo',
     repoUrl: "https://github.com/N1ppexd/nodeFlow",
+    npmUrl: "https://www.npmjs.com/package/@n1ppe/nodeflow",
+    install: "npm install @n1ppe/nodeflow",
     media: {
       type: 'image',
       src: nodeFlowDemo,

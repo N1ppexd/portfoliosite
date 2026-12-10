@@ -21,7 +21,7 @@ export const expertiseAreas = [
 			"I build real software with AI agents while staying in charge of the design. My clearest example is nodeFlow, a graph and flowchart library with an AI backend that generates diagrams from a prompt.",
 		details: [
 			"I use AI agents to speed up prototyping and automate repetitive work, while I stay in control of the architecture, the decisions and the final result.",
-			"{nodeFlow} is a TypeScript library for interactive node graphs, mind maps and flowcharts, with a framework-agnostic canvas core and thin React components." +
+			"{nodeFlow} is a TypeScript library for interactive node graphs, mind maps and flowcharts, with a framework-agnostic canvas core and thin React components, {published on npm} as @n1ppe/nodeflow." +
 			" It includes physics-driven and tree layouts, orthogonal link routing, flowchart validation and a step-by-step runner, plus Mermaid and DOT import and export.",
 			"To make agent-assisted work reliable, I kept an {AGENTS.md} in the repository that records the architecture, conventions, commands and known pitfalls, so every session starts with the context it needs." +
 			" I also wrote {custom skills} for recurring tasks, making the agent's output consistent and easier to review.",
@@ -35,6 +35,7 @@ export const expertiseAreas = [
 		links: [
 			{ url: "https://github.com/N1ppexd/nodeFlow", label: "View nodeFlow on GitHub" },
 			{ url: "https://n1ppexd.github.io/nodeFlow/", label: "Try the live demo" },
+			{ url: "https://www.npmjs.com/package/@n1ppe/nodeflow", label: "nodeFlow on npm" },
 		],
 	},
 	{
@@ -47,7 +48,8 @@ export const expertiseAreas = [
 			"In Froggy Daycare, I had to make the frogs behave the way they're supposed to, while keeping it easy to add new behaviours, tasks and personalities later.",
 			"This meant thinking through frog states and activities, and designing a system that handles both current and future behaviours cleanly.",
 			"For Fusion Guards, I refactored large amounts of backend code full of questionable design choices and technical debt." +
-			" I implemented new solutions that improved the backend's performance, made overly complex code maintainable, and replaced unused code with better alternatives."
+			" I implemented new solutions that improved the backend's performance, made overly complex code maintainable, and replaced unused code with better alternatives.",
+			"I also solve practical problems outside games: for Pelifarmi, I built a {Discord bot} that tracked who was in the building, so everyone could be accounted for in case of a fire."
 			],
 		topics: ["Analytical thinking", "Solution development", "Decision making"],
 	},

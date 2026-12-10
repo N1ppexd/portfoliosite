@@ -6,7 +6,8 @@ import { expertiseAreas } from './data/techexpertise.js'
 import { useEffect, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { useReveal } from './components/useReveal.js'
-import About from './sections/About.jsx'
+// About is hidden for now; restore this import and <About /> below to bring it back.
+// import About from './sections/About.jsx'
 import Contact from './sections/Contact.jsx'
 import Clouds from './components/Clouds.jsx'
 import Experience from './sections/Experience.jsx'
@@ -111,8 +112,8 @@ function App() {
       <Clouds />
       <main id="top">
         <Hero />
-        <About />
         <Involvements involvements={involvements} />
+        {/* <About /> */}
         <TechnicalExpertise expertiseAreas={expertiseAreas} skills={skills} />
         <Projects sections={projectSections} />
         <Experience experience={experience} />
