@@ -1,7 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
+import { Suspense, lazy, useEffect, useRef, useState } from 'react'
 import { ChevronIcon } from '../components/ChevronIcon.jsx'
 import { useSwipe } from '../components/useSwipe.js'
 import { NodeFlowDecor } from '../components/NodeFlowDecor.jsx'
+
+// Loaded only when the nodeFlow slide is shown; an empty chart box stands in meanwhile.
+const NodeFlowDemo = lazy(() => import('../components/NodeFlowDemo.jsx'))
 
 const ROTATION_DELAY = 10_000
 
@@ -238,6 +241,10 @@ function Involvements({ involvements }) {
                 <source src={activeInvolvement.media.src} type="video/mp4" />
                 Your browser does not support embedded videos.
               </video>
+            ) : activeInvolvement.media.type === 'nodeflow' ? (
+              <Suspense fallback={<div className="nodeflow-demo" />}>
+                <NodeFlowDemo />
+              </Suspense>
             ) : (
               <img
                 alt={activeInvolvement.media.alt}

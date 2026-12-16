@@ -1,6 +1,5 @@
 
 import froggyDaycareCapsule from '../pictures/froggy-daycare-capsule.jpg'
-import nodeFlowDemo from '../pictures/nodeFlow/demo.png'
 
 export const involvements = [
   {
@@ -28,11 +27,8 @@ export const involvements = [
     repoUrl: "https://github.com/N1ppexd/nodeFlow",
     npmUrl: "https://www.npmjs.com/package/@n1ppe/nodeflow",
     install: "npm install @n1ppe/nodeflow",
-    media: {
-      type: 'image',
-      src: nodeFlowDemo,
-      alt: 'nodeFlow demo editing a flowchart with a decision node and labelled Yes and No branches',
-    },
+    // A live flowchart drawn with the published package (src/components/NodeFlowDemo.jsx).
+    media: { type: 'nodeflow' },
   },
   {
     title: "Fusion Guards",
