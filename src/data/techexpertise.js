@@ -23,15 +23,11 @@ export const expertiseAreas = [
 			"I use AI agents to speed up prototyping and automate repetitive work, while I stay in control of the architecture, the decisions and the final result.",
 			"{nodeFlow} is a TypeScript library for interactive node graphs, mind maps and flowcharts, with a framework-agnostic canvas core and thin React components, {published on npm} as @n1ppe/nodeflow." +
 			" It includes physics-driven and tree layouts, orthogonal link routing, flowchart validation and a step-by-step runner, plus Mermaid and DOT import and export.",
-			"To make agent-assisted work reliable, I kept an {AGENTS.md} in the repository that records the architecture, conventions, commands and known pitfalls, so every session starts with the context it needs." +
-			" I also wrote {custom skills} for recurring tasks, making the agent's output consistent and easier to review.",
-			"Every change had to pass {automated verification}: type checking, library and demo builds, tests for link routing and diagram formats, and UI checks in headless Chrome with Playwright." +
-			" I set clear boundaries for the agent, such as keeping the core free of DOM code and keeping the flowchart and physics code in separate bundles.",
 			"I also built {nodeFlowBackend}, a dependency-free Node.js server that takes a user's prompt and generates a {graph, mind map or flowchart} from it using any OpenAI-compatible language model." +
 			" The nodeFlow demo sends the prompt and mode to the backend, then parses the model's reply into nodeFlow's text format and draws it.",
 			"The backend validates its input, limits request size, restricts which sites may call it and returns clear errors, and it has its own tests. Its system prompt mirrors the format rules in the library, so generated diagrams load reliably.",
 		],
-		topics: ["AI agents", "Custom skills", "Automated verification", "LLM backend"],
+		topics: ["AI agents", "Custom skills", "LLM backend"],
 		links: [
 			{ url: "https://github.com/N1ppexd/nodeFlow", label: "View nodeFlow on GitHub" },
 			{ url: "https://n1ppexd.github.io/nodeFlow/", label: "Try the live demo" },
@@ -40,7 +36,7 @@ export const expertiseAreas = [
 	},
 	{
 		number: "03",
-		title: "Problem Solving and Critical Thinking",
+		title: "Building great solutions",
 		description:
 			"I am skilled at analyzing complex problems and developing effective solutions.",
 		details: [

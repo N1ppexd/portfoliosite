@@ -12,8 +12,7 @@ function Hero() {
           <span aria-hidden="true" className="hero-title__glitch hero-title__glitch--blue">{name}</span>
         </h1>
         <p className="hero-copy">
-          Game developer and problem solver. I've been building games in Unity since
-          I was 13, from gameplay systems and procedural generation to live-service backends.
+          I make games and software.
         </p>
         <p className="hero-copy">
           I study Information Technology at Oulu University of Applied Sciences and start

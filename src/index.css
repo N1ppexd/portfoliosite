@@ -620,6 +620,7 @@ h1 span {
   font-weight: 500;
   letter-spacing: 0.07em;
   padding: 1rem 1.3rem;
+  margin: 0.1rem;
   text-decoration: none;
   text-transform: none;
   transition: background 150ms ease, color 150ms ease;
@@ -1518,6 +1519,58 @@ h3 {
 
 .involvement-carousel[data-project-theme='nodeflow'] .involvement-media img {
   background: #16171c;
+}
+
+/* Live FlowChart from @n1ppe/nodeflow; it fills the media box. */
+.nodeflow-demo {
+  background: #191a35;
+  height: 100%;
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+}
+
+.nodeflow-demo canvas {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.nodeflow-demo__hint {
+  background: rgb(20 21 43 / 85%);
+  border: 1px solid rgb(196 181 253 / 30%);
+  border-radius: 0.4rem;
+  bottom: 0.6rem;
+  color: #dcd8f5;
+  font-size: 0.72rem;
+  left: 0.6rem;
+  margin: 0;
+  padding: 0.25rem 0.5rem;
+  pointer-events: none;
+  position: absolute;
+}
+
+.nodeflow-demo__hint code {
+  color: #c4b5fd;
+}
+
+/* A small chart box needs all its room for the chart. */
+@container (max-width: 400px) {
+  .nodeflow-demo__hint {
+    display: none;
+  }
+}
+
+/* On touch screens the canvas would capture every touch, blocking page
+   scrolling and the showcase swipe, so the chart is shown but not dragged. */
+@media (pointer: coarse) {
+  .nodeflow-demo canvas {
+    pointer-events: none;
+  }
+
+  .nodeflow-demo__hint-action {
+    display: none;
+  }
 }
 
 .involvement-carousel__controls,
