@@ -1533,6 +1533,9 @@ h3 {
 .nodeflow-demo canvas {
   display: block;
   height: 100%;
+  /* Vertical scrolling and pinch zoom stay with the page; a horizontal swipe
+     goes to the showcase. NodeFlowDemo blocks them while a node is held. */
+  touch-action: pan-y pinch-zoom;
   width: 100%;
 }
 
@@ -1561,17 +1564,6 @@ h3 {
   }
 }
 
-/* On touch screens the canvas would capture every touch, blocking page
-   scrolling and the showcase swipe, so the chart is shown but not dragged. */
-@media (pointer: coarse) {
-  .nodeflow-demo canvas {
-    pointer-events: none;
-  }
-
-  .nodeflow-demo__hint-action {
-    display: none;
-  }
-}
 
 .involvement-carousel__controls,
 .involvement-carousel__navigation {

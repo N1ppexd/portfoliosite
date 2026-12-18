@@ -145,8 +145,9 @@ the 2024 and 2025 Pelifarmi game jams.
   behind the chart and is off on narrow screens.
 - The nodeFlow card's media is a live, read-only flowchart drawn with the published
   `@n1ppe/nodeflow` package (`src/components/NodeFlowDemo.jsx`, lazy-loaded). It must
-  not trap page scrolling: the wheel zooms only with Ctrl, and on touch screens the
-  chart ignores touches so scrolling and the showcase swipe keep working.
+  not trap page scrolling: the wheel zooms only with Ctrl. On touch screens a finger
+  that lands on a node drags it; any other touch on the chart scrolls the page,
+  pinch-zooms or swipes the showcase instead. Holding a node pauses the rotation.
 
 # Motion
 
