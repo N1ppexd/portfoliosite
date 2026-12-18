@@ -25,6 +25,7 @@ function Involvements({ involvements }) {
   const [isVisible, setIsVisible] = useState(false)
   const [isPageVisible, setIsPageVisible] = useState(!document.hidden)
   const [isVideoPlaying, setIsVideoPlaying] = useState(false)
+  const [isChartHeld, setIsChartHeld] = useState(false)
   const activeInvolvement = involvements[activeIndex]
 
   useEffect(() => {
@@ -61,7 +62,8 @@ function Involvements({ involvements }) {
       hasKeyboardFocus ||
       !isVisible ||
       !isPageVisible ||
-      isVideoPlaying
+      isVideoPlaying ||
+      isChartHeld
     ) {
       return undefined
     }
@@ -77,6 +79,7 @@ function Involvements({ involvements }) {
     activeIndex,
     hasKeyboardFocus,
     involvements.length,
+    isChartHeld,
     isHovered,
     isPageVisible,
     isVideoPlaying,
@@ -243,7 +246,7 @@ function Involvements({ involvements }) {
               </video>
             ) : activeInvolvement.media.type === 'nodeflow' ? (
               <Suspense fallback={<div className="nodeflow-demo" />}>
-                <NodeFlowDemo />
+                <NodeFlowDemo onHoldChange={setIsChartHeld} />
               </Suspense>
             ) : (
               <img
