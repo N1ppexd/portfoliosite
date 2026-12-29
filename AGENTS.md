@@ -91,10 +91,10 @@ Skydiving app: team school project for logging jumps and checking jump weather.
 
 # experience
 
-Ilta Games Oy, My own company I made for my solo project Shifter, currently not active due to lack of funding and time.
+Ilta Games Oy, My own company since 2021, made for my solo project Shifter. Still up: I use it for side projects and have started developing Shifter again.
 Pelifarmi, We made 4 games in small teams, I learned to work together. In pelifarmi one of my ideas for a game that was made was getting rid of it.
 Froggy daycare also got started from there.
-My role at Pelifarmi was Game Programmer. After leaving Pelifarmi, I helped organize
+My role at Pelifarmi was Game Programmer, in 2023. After leaving Pelifarmi, I helped organize
 the 2024 and 2025 Pelifarmi game jams.
 
 # Writing site content

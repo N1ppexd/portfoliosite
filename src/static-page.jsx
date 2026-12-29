@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { projectSections } from './data/projects.js'
 import { experience } from './data/experience.js'
 import { involvements } from './data/involvements.js'
-import { skills } from './data/skills.js'
+import { skillGroups } from './data/skills.js'
 import { expertiseAreas } from './data/techexpertise.js'
 import Contact from './sections/Contact.jsx'
 import Hero from './sections/Hero.jsx'
@@ -48,7 +48,7 @@ function StaticPage() {
 
       <section>
         <h2>Skills</h2>
-        <p>{skills.join(', ')}</p>
+        {skillGroups.map(({ title, skills }) => <p key={title}>{`${title}: ${skills.join(', ')}`}</p>)}
       </section>
 
       <section>

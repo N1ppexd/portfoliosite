@@ -1,9 +1,16 @@
-function Skills({ skills }) {
+function Skills({ skillGroups }) {
   return (
-    <div className="skills-grid">
-      {skills.map((skill) => (
-        <div className="skill-card" key={skill}>
-          <span>{skill}</span>
+    <div className="skill-groups">
+      {skillGroups.map(({ title, skills }) => (
+        <div className="skill-group" key={title}>
+          <h3>{title}</h3>
+          <ul className="skills-grid">
+            {skills.map((skill) => (
+              <li className="skill-card" key={skill}>
+                <span>{skill}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       ))}
     </div>
