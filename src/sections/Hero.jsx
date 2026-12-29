@@ -12,7 +12,7 @@ function Hero() {
           <span aria-hidden="true" className="hero-title__glitch hero-title__glitch--blue">{name}</span>
         </h1>
         <p className="hero-copy">
-          I make games and software.
+          I make games, tools, backend systems, AI integrations.
         </p>
         <p className="hero-copy">
           I study Information Technology at Oulu University of Applied Sciences and start
