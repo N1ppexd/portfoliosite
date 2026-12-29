@@ -1,7 +1,7 @@
 import { projectSections } from './data/projects.js'
 import { experience } from './data/experience.js'
 import { involvements } from './data/involvements.js'
-import { skills } from './data/skills.js'
+import { skillGroups } from './data/skills.js'
 import { expertiseAreas } from './data/techexpertise.js'
 import { useEffect, useState } from 'react'
 import { flushSync } from 'react-dom'
@@ -114,7 +114,7 @@ function App() {
         <Hero />
         <Involvements involvements={involvements} />
         {/* <About /> */}
-        <TechnicalExpertise expertiseAreas={expertiseAreas} skills={skills} />
+        <TechnicalExpertise expertiseAreas={expertiseAreas} skillGroups={skillGroups} />
         <Projects sections={projectSections} />
         <Experience experience={experience} />
         <Contact />

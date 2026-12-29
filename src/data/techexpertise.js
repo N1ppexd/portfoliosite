@@ -6,6 +6,7 @@ export const expertiseAreas = [
 			"I have a strong understanding of code patterns, architecture, and maintainable structure, especially in game development.",
 		details: [
 			"While working on Shifter, I built its systems so that new features could be added without unnecessary complexity, keeping the code clean and easy to understand as the game grew.",
+			"In Froggy Daycare, I designed the frogs' behaviour around a {state machine} with separate states and activities, to make it easy to add new behaviours, tasks and personalities later.",
 			"I care about readability and consistency, so the codebase stays approachable for current and future team members.",
 			"I apply programming patterns and software design principles to keep code maintainable and scalable.",
 			"This matters most in game development, where many systems interact. Game designers need to adjust and tweak mechanics quickly," +
@@ -36,18 +37,16 @@ export const expertiseAreas = [
 	},
 	{
 		number: "03",
-		title: "Building great solutions",
+		title: "Backend and refactoring",
 		description:
-			"I am skilled at analyzing complex problems and developing effective solutions.",
+			"I improve existing backends as well as build new ones. As an intern at Seppo Gamesmiths, I refactored the TypeScript Nakama backend of Fusion Guards, a live-service mobile game.",
 		details: [
-			"I love difficult technical problems and solving them creatively.",
-			"In Froggy Daycare, I had to make the frogs behave the way they're supposed to, while keeping it easy to add new behaviours, tasks and personalities later.",
-			"This meant thinking through frog states and activities, and designing a system that handles both current and future behaviours cleanly.",
-			"For Fusion Guards, I refactored large amounts of backend code full of questionable design choices and technical debt." +
-			" I implemented new solutions that improved the backend's performance, made overly complex code maintainable, and replaced unused code with better alternatives.",
-			"I also solve practical problems outside games: for Pelifarmi, I built a {Discord bot} that tracked who was in the building, so everyone could be accounted for in case of a fire."
-			],
-		topics: ["Analytical thinking", "Solution development", "Decision making"],
+			"The {Fusion Guards} backend had built up a lot of technical debt. I improved its performance, removed unused code and replaced overly complex systems with maintainable ones.",
+			"At Seppo Gamesmiths I also worked with {MongoDB and Docker}.",
+			"I built {nodeFlowBackend}, a dependency-free Node.js server that turns a text prompt into a graph, mind map or flowchart, and used {Firebase} for my React Native mobile apps.",
+			"I also build small practical tools: for Pelifarmi, I made a {Discord bot} that tracked who was in the building, so everyone could be accounted for in case of a fire.",
+		],
+		topics: ["TypeScript", "Nakama", "Refactoring"],
 	},
 	{
 		number: "04",

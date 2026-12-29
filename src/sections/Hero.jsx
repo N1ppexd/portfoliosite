@@ -1,4 +1,4 @@
-import portrait from '../pictures/image.png'
+import portrait from '../pictures/portrait.webp'
 
 function Hero() {
   const name = 'Niilo Hanni'
@@ -12,11 +12,12 @@ function Hero() {
           <span aria-hidden="true" className="hero-title__glitch hero-title__glitch--blue">{name}</span>
         </h1>
         <p className="hero-copy">
-          I make games and software.
+          I make games, tools, backend systems and AI integrations.
         </p>
         <p className="hero-copy">
           I study Information Technology at Oulu University of Applied Sciences and start
-          my final year in January 2027. I'm open to engineering work in games and beyond.
+          my final year in January 2027. I'm looking for a summer job, project work or a thesis
+          topic, in games and beyond.
         </p>
         <p className="email-link">
           <a href="mailto:niilohanni@gmail.com">

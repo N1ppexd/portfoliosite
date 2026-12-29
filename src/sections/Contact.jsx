@@ -3,8 +3,8 @@ function Contact() {
     <section className="contact" id="contact" aria-labelledby="contact-title">
       <h2 data-reveal id="contact-title">Contact me</h2>
       <p data-reveal>
-        Looking for an intern, a developer, or someone to solve a tricky problem? Send me an
-        email, see what I'm working on on GitHub, or connect with me on LinkedIn.
+        I'm looking for a summer job, project work or a thesis topic. If you have something in
+        mind, send me an email, see what I'm working on on GitHub, or connect with me on LinkedIn.
       </p>
       <a
         className="button button-light"

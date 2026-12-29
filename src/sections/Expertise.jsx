@@ -11,7 +11,7 @@ const views = [
 	{ id: 'skills', label: 'Skills', panelId: 'skills-panel' },
 ]
 
-export default function TechnicalExpertise({ expertiseAreas, skills }) {
+export default function TechnicalExpertise({ expertiseAreas, skillGroups }) {
 	const [selectedArea, setSelectedArea] = useState(null)
 	const [activeView, setActiveView] = useState(
 		() => window.location.hash === '#skills' ? 'skills' : 'expertise',
@@ -124,7 +124,7 @@ export default function TechnicalExpertise({ expertiseAreas, skills }) {
 									</article>
 								))}
 							</div>
-					) : <Skills skills={skills} />}
+					) : <Skills skillGroups={skillGroups} />}
 					renderPanels={(panels) => (
 						<div className="technical-expertise__pagination">
 							<button

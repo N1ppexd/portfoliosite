@@ -99,8 +99,9 @@ export const projectSections = [
       {
         title: 'Alien Rescue',
         smallDescription: 'Save your alien children from humans or die.',
-        description: 'Save your alien children from humans or die.',
-        stack: [],
+        description:
+          'Save your alien children from humans or die. A team project where I built {gameplay mechanics, NPC behaviour, UI, visual effects and shaders}, and helped my teammates solve technical issues.',
+        stack: ['Unity', 'C#', 'NPC behaviour', 'Shaders', 'Visual effects'],
         status: 'Windows executable',
         image: alienRescueCapsule,
         url: 'https://n1ppe.itch.io/alien-rescue',
@@ -164,7 +165,7 @@ export const projectSections = [
         smallDescription: 'A mobile app for tracking courses and deadlines, with AI-powered notes.',
         description: 'A mobile study helper I built for my girlfriend. It lets you add courses, set deadlines and track progress. \n' +
         'An upcoming {AI-powered} feature turns {photos of handwritten notes into Markdown notes}.',
-        stack: ['React Native', 'TypeScript', 'Expo',  'AI features'],
+        stack: ['React Native', 'TypeScript', 'Expo', 'Firebase', 'AI features'],
         status: 'Private app',
         image: '', // Add the image import and path here
       },
@@ -172,7 +173,7 @@ export const projectSections = [
         title: 'Skydiving app',
         smallDescription: 'A team school project for logging jumps and checking jump weather.',
         description: 'A mobile app for skydivers, made as a team school project. It logs jumps, shows jump history and displays the jump weather.',
-        stack: ['React Native', 'TypeScript', 'Expo'],
+        stack: ['React Native', 'TypeScript', 'Expo', 'Firebase'],
         status: 'GitHub repository / school project',
         image: '', // Add the image import and path here
         repoLink: 'https://github.com/Mobiilikehitysprojekti-R15/Mobiilikehitysprojekti',
